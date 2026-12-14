@@ -4,7 +4,7 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-karimfeki.is--a.dev-9CFF00?style=for-the-badge&labelColor=0b0e07)](https://karimfeki.is-a.dev)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-karimfeki.pages.dev-9CFF00?style=for-the-badge&labelColor=0b0e07)](https://karimfeki.pages.dev)
 [![GitHub](https://img.shields.io/badge/GitHub-fekikarim-9CFF00?style=for-the-badge&logo=github&labelColor=0b0e07)](https://github.com/fekikarim)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Karim_Feki-9CFF00?style=for-the-badge&logo=linkedin&labelColor=0b0e07)](https://www.linkedin.com/in/karimfeki/)
 [![Email](https://img.shields.io/badge/Email-Contact-9CFF00?style=for-the-badge&logo=gmail&labelColor=0b0e07)](mailto:feki.karim28@gmail.com)
