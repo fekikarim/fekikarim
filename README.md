@@ -165,8 +165,8 @@ I translate business requirements into integrated digital solutions across web, 
 
 <div align="center" style="display:flex; gap:25px; justify-content:center; align-items:center; margin-top:10px;">
 
-<a href="https://karimfeki.is-a.dev" target="_blank">
-  <img src="https://skillicons.dev/icons?i=link" alt="Portfolio" width="60" height="60"/>
+<a href="https://karimfeki.pages.dev" target="_blank">
+  <img src="https://skillicons.dev/icons?i=cloudflare" alt="Portfolio" width="60" height="60"/>
 </a>
 
 <a href="https://github.com/fekikarim" target="_blank">
@@ -186,7 +186,7 @@ I translate business requirements into integrated digital solutions across web, 
 </a>
 
 <a href="https://linktr.ee/karimfeki" target="_blank">
-  <img src="https://skillicons.dev/icons?i=linktree" alt="Linktree" width="60" height="60"/>
+  <img src="https://skillicons.dev/icons?i=ros" alt="Linktree" width="60" height="60"/>
 </a>
 
 </div>
